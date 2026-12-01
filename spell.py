@@ -1,3 +1,3 @@
-power = 10
+power = 999
 
 print("Сила:", power)
