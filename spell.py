@@ -1,4 +1,2 @@
-
-power = 99
-
-print("Сила:", power)
+power = 777
+print(f"Сила: {power}")
